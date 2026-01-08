@@ -24,3 +24,5 @@ This project was built to practice core C++ concepts such as structures, vectors
 ```bash
 g++ main.cpp -o main
 ./main
+
+-first contribution by Alishah Zafar
